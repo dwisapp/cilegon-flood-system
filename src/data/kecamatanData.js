@@ -1,0 +1,58 @@
+export const kecamatanData = [
+  { name: 'Ciwandan', lat: -6.0400, lng: 105.9800, risk: 'high', floods: 47, description: 'Area industri, aliran air terhambat pagar PT Krakatau Steel' },
+  { name: 'Citangkil', lat: -6.0150, lng: 106.0100, risk: 'high', floods: 38, description: 'Padat penduduk, saluran drainase tidak memadai' },
+  { name: 'Cibeber', lat: -6.0100, lng: 106.0600, risk: 'medium', floods: 22, description: 'Risiko sedang, banjir kiriman dari wilayah atas' },
+  { name: 'Jombang', lat: -6.0000, lng: 106.0800, risk: 'medium', floods: 18, description: 'Kawasan perumahan, sistem drainase perlu perbaikan' },
+  { name: 'Grogol', lat: -5.9800, lng: 106.0300, risk: 'low', floods: 8, description: 'Risiko rendah, elevasi relatif lebih tinggi' },
+  { name: 'Pulomerak', lat: -5.9200, lng: 105.9500, risk: 'low', floods: 5, description: 'Area pelabuhan, risiko dari limpasan air laut saat pasang' },
+  { name: 'Purwakarta', lat: -6.0300, lng: 106.0900, risk: 'medium', floods: 15, description: 'Kawasan campuran, beberapa titik drainase mampet' },
+  { name: 'Gerogol', lat: -5.9900, lng: 106.0200, risk: 'low', floods: 6, description: 'Kawasan yang relatif aman dari banjir tahunan' },
+]
+
+export const infrastructureProblems = [
+  {
+    id: 1,
+    lat: -6.0380,
+    lng: 105.9750,
+    type: 'pagar_ks',
+    label: 'Pagar PT Krakatau Steel',
+    description: 'Pagar industri dituding hambat aliran air ke laut. Warga sudah protes sejak 2019.',
+    severity: 'high',
+  },
+  {
+    id: 2,
+    lat: -6.0200,
+    lng: 106.0050,
+    type: 'drainase_mampet',
+    label: 'Drainase Citangkil Mampet',
+    description: 'Saluran drainase utama Citangkil tersumbat sampah dan sedimentasi',
+    severity: 'high',
+  },
+  {
+    id: 3,
+    lat: -6.0120,
+    lng: 106.0550,
+    type: 'drainase_mampet',
+    label: 'Drainase Cibeber Mampet',
+    description: 'Gorong-gorong di bawah jalan utama Cibeber tidak pernah dikeruk',
+    severity: 'medium',
+  },
+  {
+    id: 4,
+    lat: -6.0050,
+    lng: 106.0820,
+    type: 'bangunan_liar',
+    label: 'Bangunan Liar di Atas Saluran',
+    description: 'Bangunan semi-permanen menutupi saluran air, memperparah genangan',
+    severity: 'medium',
+  },
+  {
+    id: 5,
+    lat: -6.0300,
+    lng: 106.0180,
+    type: 'drainase_mampet',
+    label: 'Kali Cilegon Tersumbat',
+    description: 'Kali utama Cilegon tidak dikeruk bertahun-tahun, kapasitas menurun drastis',
+    severity: 'high',
+  },
+]
