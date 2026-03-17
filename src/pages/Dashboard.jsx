@@ -137,8 +137,8 @@ export default function Dashboard() {
           <div className="bg-surface border border-amber-600/40 rounded-lg p-4 font-mono">
             <p className="font-semibold text-amber-400 mb-1">💡 Fakta yang perlu diketahui:</p>
             <ul className="space-y-1 text-amber-200/80 text-xs">
-              <li>• Sistem peringatan dini bisa dibangun dengan <strong className="text-amber-300">Rp 530 Juta</strong> — kurang dari 0,025% APBD Cilegon</li>
               <li>• Banjir Januari 2026: <strong className="text-amber-300">3.509 jiwa terdampak</strong>, ribuan rumah terendam</li>
+              <li>• Titik rawan banjir: <strong className="text-amber-300">Citangkil, Jombang, Ciwandan</strong> adalah 3 kecamatan terparah</li>
               <li>• Cilegon <strong className="text-amber-300">belum memiliki sistem peringatan dini banjir resmi</strong></li>
             </ul>
           </div>
